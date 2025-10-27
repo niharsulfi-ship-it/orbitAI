@@ -1,0 +1,189 @@
+/* Backdrop */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+/* Modal Box */
+.modal {
+  width: 720px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  font-family: "Inter", sans-serif;
+  animation: fadeIn 0.3s ease;
+}
+
+/* Header */
+.modal-header {
+  background: linear-gradient(90deg, #0c819b, #11788c);
+  color: #fff;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.modal-header h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.close {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.close:hover {
+  opacity: 0.7;
+}
+
+/* Body */
+.modal-body {
+  padding: 24px;
+}
+
+.field {
+  margin-bottom: 18px;
+}
+
+.field .label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+  display: block;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 14px;
+  border: 1px solid #d0d7de;
+  border-radius: 6px;
+  background: #fff;
+  outline: none;
+  transition: border 0.2s, box-shadow 0.2s;
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: #0c819b;
+  box-shadow: 0 0 0 2px rgba(12, 129, 155, 0.2);
+}
+
+/* Add schema link */
+.add-link {
+  display: inline-block;
+  margin-top: 6px;
+  color: #0b63d6;
+  font-weight: 500;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.add-link:hover {
+  text-decoration: underline;
+}
+
+/* Blue box for added schemas */
+.blue-box {
+  background: #eef6ff;
+  border: 1px solid #d3e4ff;
+  padding: 16px;
+  border-radius: 8px;
+  margin-top: 14px;
+  min-height: 50px;
+}
+
+.hint {
+  color: #666;
+  font-size: 14px;
+  text-align: center;
+  padding: 8px;
+}
+
+/* Schema rows */
+.schema-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.schema-row select {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.remove {
+  background: #dc3545;
+  border: none;
+  color: #fff;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.remove:hover {
+  background: #c82333;
+}
+
+/* Footer */
+.modal-footer {
+  border-top: 1px solid #eee;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.modal-footer button {
+  padding: 8px 18px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.modal-footer button:hover {
+  opacity: 0.9;
+}
+
+.modal-footer button:not(.primary) {
+  background: #f4f4f4;
+  color: #333;
+}
+
+.modal-footer .primary {
+  background: #0078d4;
+  color: #fff;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
